@@ -1,0 +1,1020 @@
+[
+  {
+    "@type": "Product",
+    "productID": "PROD-001",
+    "name": "Organic Whole Milk",
+    "sku": "MILK-ORG-001",
+    "image": ["http://localhost:10999/images/milk.jpg"],
+    "brand": {"@type": "Brand", "name": "Happy Farms"},
+    "offers": {
+      "price": "5.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh organic whole milk, 1 gallon. No antibiotics or growth hormones.",
+    "gtin": "0012345600001",
+    "category": "Dairy > Milk",
+    "nutritionInfo": {"calories": 150, "protein": "8g", "fat": "8g", "carbs": "12g"},
+    "unitSize": "1 gallon",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-002",
+    "name": "Large Brown Eggs",
+    "sku": "EGG-BRN-001",
+    "image": ["http://localhost:10999/images/eggs.jpg"],
+    "brand": {"@type": "Brand", "name": "Farm Fresh"},
+    "offers": {
+      "price": "4.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Farm fresh large brown eggs, 12 count. Cage-free.",
+    "gtin": "0012345600002",
+    "category": "Dairy > Eggs",
+    "unitSize": "12 count",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-003",
+    "name": "Organic Baby Spinach",
+    "sku": "VEG-SPN-001",
+    "image": ["http://localhost:10999/images/spinach.jpg"],
+    "brand": {"@type": "Brand", "name": "Green Valley"},
+    "offers": {
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Triple-washed organic baby spinach, ready to eat.",
+    "gtin": "0012345600003",
+    "category": "Produce > Vegetables > Leafy Greens",
+    "nutritionInfo": {"calories": 7, "protein": "1g", "fat": "0g", "carbs": "1g"},
+    "unitSize": "5 oz",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-004",
+    "name": "Boneless Chicken Breast",
+    "sku": "MEAT-CHK-001",
+    "image": ["http://localhost:10999/images/chicken.jpg"],
+    "brand": {"@type": "Brand", "name": "Nature's Promise"},
+    "offers": {
+      "price": "8.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh boneless skinless chicken breast. No antibiotics ever.",
+    "gtin": "0012345600004",
+    "category": "Meat & Seafood > Poultry > Chicken",
+    "nutritionInfo": {"calories": 165, "protein": "31g", "fat": "3.6g", "carbs": "0g"},
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-005",
+    "name": "Extra Virgin Olive Oil",
+    "sku": "OIL-OLV-001",
+    "image": ["http://localhost:10999/images/olive_oil.jpg"],
+    "brand": {"@type": "Brand", "name": "Mediterranean Gold"},
+    "offers": {
+      "price": "12.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Cold-pressed extra virgin olive oil from Greece. Perfect for cooking and salads.",
+    "gtin": "0012345600005",
+    "category": "Pantry > Oils & Vinegars",
+    "unitSize": "500ml",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-006",
+    "name": "Whole Wheat Bread",
+    "sku": "BREAD-WW-001",
+    "image": ["http://localhost:10999/images/bread.jpg"],
+    "brand": {"@type": "Brand", "name": "Artisan Bakery"},
+    "offers": {
+      "price": "4.29",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Freshly baked whole wheat bread. No preservatives.",
+    "gtin": "0012345600006",
+    "category": "Bakery > Bread",
+    "nutritionInfo": {"calories": 80, "protein": "4g", "fat": "1g", "carbs": "15g"},
+    "unitSize": "1 loaf (20 oz)",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-007",
+    "name": "Fresh Atlantic Salmon",
+    "sku": "FISH-SAL-001",
+    "image": ["http://localhost:10999/images/salmon.jpg"],
+    "brand": {"@type": "Brand", "name": "Ocean Catch"},
+    "offers": {
+      "price": "14.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh Atlantic salmon fillet. Rich in omega-3 fatty acids.",
+    "gtin": "0012345600007",
+    "category": "Meat & Seafood > Seafood > Fish",
+    "nutritionInfo": {"calories": 208, "protein": "20g", "fat": "13g", "carbs": "0g"},
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-008",
+    "name": "Organic Avocados",
+    "sku": "FRT-AVO-001",
+    "image": ["http://localhost:10999/images/avocado.jpg"],
+    "brand": {"@type": "Brand", "name": "California Organics"},
+    "offers": {
+      "price": "5.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Ripe and ready organic Hass avocados. Pack of 4.",
+    "gtin": "0012345600008",
+    "category": "Produce > Fruits",
+    "nutritionInfo": {"calories": 234, "protein": "3g", "fat": "21g", "carbs": "12g"},
+    "unitSize": "4 count",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-009",
+    "name": "Greek Yogurt Plain",
+    "sku": "DAIRY-YOG-001",
+    "image": ["http://localhost:10999/images/yogurt.jpg"],
+    "brand": {"@type": "Brand", "name": "Olympus"},
+    "offers": {
+      "price": "5.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Creamy plain Greek yogurt. High protein, low fat.",
+    "gtin": "0012345600009",
+    "category": "Dairy > Yogurt",
+    "nutritionInfo": {"calories": 100, "protein": "17g", "fat": "0g", "carbs": "6g"},
+    "unitSize": "32 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-010",
+    "name": "Organic Bananas",
+    "sku": "FRT-BAN-001",
+    "image": ["http://localhost:10999/images/bananas.jpg"],
+    "brand": {"@type": "Brand", "name": "Tropical Farms"},
+    "offers": {
+      "price": "2.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh organic bananas. Bunch of approximately 6.",
+    "gtin": "0012345600010",
+    "category": "Produce > Fruits",
+    "nutritionInfo": {"calories": 105, "protein": "1g", "fat": "0g", "carbs": "27g"},
+    "unitSize": "1 bunch (~6)",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-011",
+    "name": "Sharp Cheddar Cheese",
+    "sku": "DAIRY-CHD-001",
+    "image": ["http://localhost:10999/images/cheddar.jpg"],
+    "brand": {"@type": "Brand", "name": "Vermont Valley"},
+    "offers": {
+      "price": "6.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Aged sharp cheddar cheese block. Perfect for sandwiches and cooking.",
+    "gtin": "0012345600011",
+    "category": "Dairy > Cheese",
+    "nutritionInfo": {"calories": 113, "protein": "7g", "fat": "9g", "carbs": "0g"},
+    "unitSize": "8 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-012",
+    "name": "Jasmine Rice",
+    "sku": "GRAIN-RIC-001",
+    "image": ["http://localhost:10999/images/rice.jpg"],
+    "brand": {"@type": "Brand", "name": "Thai Kitchen"},
+    "offers": {
+      "price": "8.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Premium Thai jasmine rice. Fragrant and fluffy.",
+    "gtin": "0012345600012",
+    "category": "Pantry > Grains & Rice",
+    "nutritionInfo": {"calories": 160, "protein": "3g", "fat": "0g", "carbs": "36g"},
+    "unitSize": "5 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-013",
+    "name": "Organic Tomatoes",
+    "sku": "VEG-TOM-001",
+    "image": ["http://localhost:10999/images/tomatoes.jpg"],
+    "brand": {"@type": "Brand", "name": "Garden Fresh"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Vine-ripened organic tomatoes. Pack of 4.",
+    "gtin": "0012345600013",
+    "category": "Produce > Vegetables",
+    "nutritionInfo": {"calories": 22, "protein": "1g", "fat": "0g", "carbs": "5g"},
+    "unitSize": "4 count",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-014",
+    "name": "Fresh Garlic",
+    "sku": "VEG-GAR-001",
+    "image": ["http://localhost:10999/images/garlic.jpg"],
+    "brand": {"@type": "Brand", "name": "California Farms"},
+    "offers": {
+      "price": "0.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh garlic bulb. Essential for cooking.",
+    "gtin": "0012345600014",
+    "category": "Produce > Vegetables",
+    "unitSize": "1 bulb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-015",
+    "name": "Yellow Onions",
+    "sku": "VEG-ONI-001",
+    "image": ["http://localhost:10999/images/onions.jpg"],
+    "brand": {"@type": "Brand", "name": "Farm Fresh"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh yellow onions. 3 lb bag.",
+    "gtin": "0012345600015",
+    "category": "Produce > Vegetables",
+    "unitSize": "3 lb bag",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-016",
+    "name": "Ground Beef 85% Lean",
+    "sku": "MEAT-BEF-001",
+    "image": ["http://localhost:10999/images/ground_beef.jpg"],
+    "brand": {"@type": "Brand", "name": "Prime Ranch"},
+    "offers": {
+      "price": "7.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh ground beef, 85% lean 15% fat.",
+    "gtin": "0012345600016",
+    "category": "Meat & Seafood > Beef",
+    "nutritionInfo": {"calories": 215, "protein": "21g", "fat": "13g", "carbs": "0g"},
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-017",
+    "name": "Spaghetti Pasta",
+    "sku": "PASTA-SPG-001",
+    "image": ["http://localhost:10999/images/spaghetti.jpg"],
+    "brand": {"@type": "Brand", "name": "Bella Italia"},
+    "offers": {
+      "price": "2.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Traditional Italian spaghetti pasta.",
+    "gtin": "0012345600017",
+    "category": "Pantry > Pasta",
+    "nutritionInfo": {"calories": 200, "protein": "7g", "fat": "1g", "carbs": "42g"},
+    "unitSize": "16 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-018",
+    "name": "Marinara Sauce",
+    "sku": "SAUCE-MAR-001",
+    "image": ["http://localhost:10999/images/marinara.jpg"],
+    "brand": {"@type": "Brand", "name": "Nonna's Kitchen"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Traditional marinara sauce made with San Marzano tomatoes.",
+    "gtin": "0012345600018",
+    "category": "Pantry > Sauces",
+    "unitSize": "24 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-019",
+    "name": "Fresh Basil",
+    "sku": "HERB-BAS-001",
+    "image": ["http://localhost:10999/images/basil.jpg"],
+    "brand": {"@type": "Brand", "name": "Herb Garden"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh sweet basil. Perfect for Italian dishes.",
+    "gtin": "0012345600019",
+    "category": "Produce > Herbs",
+    "unitSize": "1 bunch",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-020",
+    "name": "Butter Unsalted",
+    "sku": "DAIRY-BUT-001",
+    "image": ["http://localhost:10999/images/butter.jpg"],
+    "brand": {"@type": "Brand", "name": "Land O'Lakes"},
+    "offers": {
+      "price": "5.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Unsalted butter sticks. Perfect for baking.",
+    "gtin": "0012345600020",
+    "category": "Dairy > Butter",
+    "nutritionInfo": {"calories": 100, "protein": "0g", "fat": "11g", "carbs": "0g"},
+    "unitSize": "1 lb (4 sticks)",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-021",
+    "name": "All-Purpose Flour",
+    "sku": "BAKE-FLR-001",
+    "image": ["http://localhost:10999/images/flour.jpg"],
+    "brand": {"@type": "Brand", "name": "King Arthur"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Unbleached all-purpose flour. Great for all your baking needs.",
+    "gtin": "0012345600021",
+    "category": "Pantry > Baking",
+    "unitSize": "5 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-022",
+    "name": "Granulated Sugar",
+    "sku": "BAKE-SUG-001",
+    "image": ["http://localhost:10999/images/sugar.jpg"],
+    "brand": {"@type": "Brand", "name": "Domino"},
+    "offers": {
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Pure cane granulated sugar.",
+    "gtin": "0012345600022",
+    "category": "Pantry > Baking",
+    "unitSize": "4 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-023",
+    "name": "Honey",
+    "sku": "SWEET-HON-001",
+    "image": ["http://localhost:10999/images/honey.jpg"],
+    "brand": {"@type": "Brand", "name": "Nature's Gold"},
+    "offers": {
+      "price": "8.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Raw unfiltered honey. Local wildflower blend.",
+    "gtin": "0012345600023",
+    "category": "Pantry > Sweeteners",
+    "unitSize": "16 oz",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-024",
+    "name": "Lemons",
+    "sku": "FRT-LEM-001",
+    "image": ["http://localhost:10999/images/lemons.jpg"],
+    "brand": {"@type": "Brand", "name": "Sunkist"},
+    "offers": {
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh Sunkist lemons. Bag of 6.",
+    "gtin": "0012345600024",
+    "category": "Produce > Fruits > Citrus",
+    "unitSize": "6 count",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-025",
+    "name": "Broccoli Crowns",
+    "sku": "VEG-BRC-001",
+    "image": ["http://localhost:10999/images/broccoli.jpg"],
+    "brand": {"@type": "Brand", "name": "Green Valley"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh broccoli crowns. Per pound.",
+    "gtin": "0012345600025",
+    "category": "Produce > Vegetables",
+    "nutritionInfo": {"calories": 31, "protein": "3g", "fat": "0g", "carbs": "6g"},
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-026",
+    "name": "Carrots",
+    "sku": "VEG-CAR-001",
+    "image": ["http://localhost:10999/images/carrots.jpg"],
+    "brand": {"@type": "Brand", "name": "Farm Fresh"},
+    "offers": {
+      "price": "1.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh whole carrots. 2 lb bag.",
+    "gtin": "0012345600026",
+    "category": "Produce > Vegetables",
+    "nutritionInfo": {"calories": 41, "protein": "1g", "fat": "0g", "carbs": "10g"},
+    "unitSize": "2 lb bag",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-027",
+    "name": "Celery",
+    "sku": "VEG-CEL-001",
+    "image": ["http://localhost:10999/images/celery.jpg"],
+    "brand": {"@type": "Brand", "name": "Green Valley"},
+    "offers": {
+      "price": "2.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh celery bunch.",
+    "gtin": "0012345600027",
+    "category": "Produce > Vegetables",
+    "unitSize": "1 bunch",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-028",
+    "name": "Red Bell Peppers",
+    "sku": "VEG-PEP-001",
+    "image": ["http://localhost:10999/images/bell_pepper.jpg"],
+    "brand": {"@type": "Brand", "name": "Garden Fresh"},
+    "offers": {
+      "price": "1.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh red bell pepper. Each.",
+    "gtin": "0012345600028",
+    "category": "Produce > Vegetables",
+    "unitSize": "1 each",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-029",
+    "name": "Mushrooms White",
+    "sku": "VEG-MSH-001",
+    "image": ["http://localhost:10999/images/mushrooms.jpg"],
+    "brand": {"@type": "Brand", "name": "Fungi Farms"},
+    "offers": {
+      "price": "3.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh white button mushrooms.",
+    "gtin": "0012345600029",
+    "category": "Produce > Vegetables",
+    "unitSize": "8 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-030",
+    "name": "Potatoes Russet",
+    "sku": "VEG-POT-001",
+    "image": ["http://localhost:10999/images/potatoes.jpg"],
+    "brand": {"@type": "Brand", "name": "Idaho Gold"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Premium Idaho russet potatoes.",
+    "gtin": "0012345600030",
+    "category": "Produce > Vegetables",
+    "nutritionInfo": {"calories": 161, "protein": "4g", "fat": "0g", "carbs": "37g"},
+    "unitSize": "5 lb bag",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-031",
+    "name": "Parmesan Cheese",
+    "sku": "DAIRY-PRM-001",
+    "image": ["http://localhost:10999/images/parmesan.jpg"],
+    "brand": {"@type": "Brand", "name": "Belgioioso"},
+    "offers": {
+      "price": "7.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Authentic Parmigiano-Reggiano cheese wedge.",
+    "gtin": "0012345600031",
+    "category": "Dairy > Cheese",
+    "unitSize": "5 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-032",
+    "name": "Chicken Stock",
+    "sku": "SOUP-STK-001",
+    "image": ["http://localhost:10999/images/chicken_stock.jpg"],
+    "brand": {"@type": "Brand", "name": "Swanson"},
+    "offers": {
+      "price": "3.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Rich chicken stock. Low sodium.",
+    "gtin": "0012345600032",
+    "category": "Pantry > Soups & Stocks",
+    "unitSize": "32 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-033",
+    "name": "Bacon",
+    "sku": "MEAT-BAC-001",
+    "image": ["http://localhost:10999/images/bacon.jpg"],
+    "brand": {"@type": "Brand", "name": "Oscar Mayer"},
+    "offers": {
+      "price": "7.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Thick cut hardwood smoked bacon.",
+    "gtin": "0012345600033",
+    "category": "Meat & Seafood > Pork",
+    "unitSize": "16 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-034",
+    "name": "Sour Cream",
+    "sku": "DAIRY-SRC-001",
+    "image": ["http://localhost:10999/images/sour_cream.jpg"],
+    "brand": {"@type": "Brand", "name": "Daisy"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Pure and natural sour cream.",
+    "gtin": "0012345600034",
+    "category": "Dairy > Sour Cream",
+    "unitSize": "16 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-035",
+    "name": "Green Onions",
+    "sku": "VEG-GON-001",
+    "image": ["http://localhost:10999/images/green_onions.jpg"],
+    "brand": {"@type": "Brand", "name": "Farm Fresh"},
+    "offers": {
+      "price": "1.29",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh green onions bunch.",
+    "gtin": "0012345600035",
+    "category": "Produce > Vegetables",
+    "unitSize": "1 bunch",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-036",
+    "name": "Heavy Cream",
+    "sku": "DAIRY-HVC-001",
+    "image": ["http://localhost:10999/images/heavy_cream.jpg"],
+    "brand": {"@type": "Brand", "name": "Organic Valley"},
+    "offers": {
+      "price": "5.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Organic heavy whipping cream.",
+    "gtin": "0012345600036",
+    "category": "Dairy > Cream",
+    "unitSize": "16 oz",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-037",
+    "name": "Soy Sauce",
+    "sku": "SAUCE-SOY-001",
+    "image": ["http://localhost:10999/images/soy_sauce.jpg"],
+    "brand": {"@type": "Brand", "name": "Kikkoman"},
+    "offers": {
+      "price": "4.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Naturally brewed soy sauce.",
+    "gtin": "0012345600037",
+    "category": "Pantry > Asian",
+    "unitSize": "10 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-038",
+    "name": "Ginger Root",
+    "sku": "VEG-GIN-001",
+    "image": ["http://localhost:10999/images/ginger.jpg"],
+    "brand": {"@type": "Brand", "name": "Farm Fresh"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh ginger root. Per pound.",
+    "gtin": "0012345600038",
+    "category": "Produce > Vegetables",
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-039",
+    "name": "Lime",
+    "sku": "FRT-LIM-001",
+    "image": ["http://localhost:10999/images/limes.jpg"],
+    "brand": {"@type": "Brand", "name": "Sunkist"},
+    "offers": {
+      "price": "0.50",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh lime. Each.",
+    "gtin": "0012345600039",
+    "category": "Produce > Fruits > Citrus",
+    "unitSize": "1 each",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-040",
+    "name": "Cilantro",
+    "sku": "HERB-CIL-001",
+    "image": ["http://localhost:10999/images/cilantro.jpg"],
+    "brand": {"@type": "Brand", "name": "Herb Garden"},
+    "offers": {
+      "price": "1.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Fresh cilantro bunch.",
+    "gtin": "0012345600040",
+    "category": "Produce > Herbs",
+    "unitSize": "1 bunch",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-041",
+    "name": "Black Beans Canned",
+    "sku": "CAN-BLB-001",
+    "image": ["http://localhost:10999/images/black_beans.jpg"],
+    "brand": {"@type": "Brand", "name": "Goya"},
+    "offers": {
+      "price": "1.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Premium black beans.",
+    "gtin": "0012345600041",
+    "category": "Pantry > Canned Goods",
+    "unitSize": "15 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-042",
+    "name": "Corn Tortillas",
+    "sku": "BREAD-TORT-001",
+    "image": ["http://localhost:10999/images/tortillas.jpg"],
+    "brand": {"@type": "Brand", "name": "Mission"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Authentic corn tortillas. 30 count.",
+    "gtin": "0012345600042",
+    "category": "Bakery > Tortillas",
+    "unitSize": "30 count",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-043",
+    "name": "Salsa Verde",
+    "sku": "SAUCE-SAL-001",
+    "image": ["http://localhost:10999/images/salsa.jpg"],
+    "brand": {"@type": "Brand", "name": "Herdez"},
+    "offers": {
+      "price": "3.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Authentic Mexican salsa verde.",
+    "gtin": "0012345600043",
+    "category": "Pantry > Mexican",
+    "unitSize": "16 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-044",
+    "name": "Shrimp Raw",
+    "sku": "FISH-SHR-001",
+    "image": ["http://localhost:10999/images/shrimp.jpg"],
+    "brand": {"@type": "Brand", "name": "Ocean Catch"},
+    "offers": {
+      "price": "12.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Large raw shrimp, peeled and deveined. 16-20 count.",
+    "gtin": "0012345600044",
+    "category": "Meat & Seafood > Seafood > Shellfish",
+    "nutritionInfo": {"calories": 99, "protein": "24g", "fat": "0g", "carbs": "0g"},
+    "unitSize": "1 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-045",
+    "name": "Coconut Milk",
+    "sku": "CAN-COC-001",
+    "image": ["http://localhost:10999/images/coconut_milk.jpg"],
+    "brand": {"@type": "Brand", "name": "Thai Kitchen"},
+    "offers": {
+      "price": "2.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Premium coconut milk. Full fat.",
+    "gtin": "0012345600045",
+    "category": "Pantry > Asian",
+    "unitSize": "13.66 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-046",
+    "name": "Curry Powder",
+    "sku": "SPICE-CUR-001",
+    "image": ["http://localhost:10999/images/curry_powder.jpg"],
+    "brand": {"@type": "Brand", "name": "McCormick"},
+    "offers": {
+      "price": "5.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Aromatic curry powder blend.",
+    "gtin": "0012345600046",
+    "category": "Pantry > Spices",
+    "unitSize": "2 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-047",
+    "name": "Basmati Rice",
+    "sku": "GRAIN-BAS-001",
+    "image": ["http://localhost:10999/images/basmati.jpg"],
+    "brand": {"@type": "Brand", "name": "Tilda"},
+    "offers": {
+      "price": "9.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Premium aged basmati rice.",
+    "gtin": "0012345600047",
+    "category": "Pantry > Grains & Rice",
+    "unitSize": "5 lb",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-048",
+    "name": "Cumin Ground",
+    "sku": "SPICE-CUM-001",
+    "image": ["http://localhost:10999/images/cumin.jpg"],
+    "brand": {"@type": "Brand", "name": "McCormick"},
+    "offers": {
+      "price": "4.49",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Ground cumin spice.",
+    "gtin": "0012345600048",
+    "category": "Pantry > Spices",
+    "unitSize": "1.5 oz",
+    "isOrganic": false
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-049",
+    "name": "Apple Cider Vinegar",
+    "sku": "VIN-ACV-001",
+    "image": ["http://localhost:10999/images/apple_cider_vinegar.jpg"],
+    "brand": {"@type": "Brand", "name": "Bragg"},
+    "offers": {
+      "price": "6.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Organic raw unfiltered apple cider vinegar with the mother.",
+    "gtin": "0012345600049",
+    "category": "Pantry > Oils & Vinegars",
+    "unitSize": "16 oz",
+    "isOrganic": true
+  },
+  {
+    "@type": "Product",
+    "productID": "PROD-050",
+    "name": "Dijon Mustard",
+    "sku": "COND-DJM-001",
+    "image": ["http://localhost:10999/images/dijon_mustard.jpg"],
+    "brand": {"@type": "Brand", "name": "Grey Poupon"},
+    "offers": {
+      "price": "4.99",
+      "priceCurrency": "USD",
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition"
+    },
+    "description": "Classic Dijon mustard.",
+    "gtin": "0012345600050",
+    "category": "Pantry > Condiments",
+    "unitSize": "8 oz",
+    "isOrganic": false
+  }
+]

@@ -1,0 +1,355 @@
+[
+  {
+    "recipeID": "REC-001",
+    "name": "Classic Spaghetti Bolognese",
+    "description": "A hearty Italian pasta dish with rich meat sauce.",
+    "servings": 4,
+    "prepTime": "15 minutes",
+    "cookTime": "45 minutes",
+    "difficulty": "Easy",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/spaghetti_bolognese.jpg",
+    "ingredients": [
+      {"productID": "PROD-017", "name": "Spaghetti Pasta", "quantity": 1, "notes": "1 box"},
+      {"productID": "PROD-016", "name": "Ground Beef 85% Lean", "quantity": 1, "notes": "1 lb"},
+      {"productID": "PROD-018", "name": "Marinara Sauce", "quantity": 1, "notes": "1 jar"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 2, "notes": "2 cloves"},
+      {"productID": "PROD-015", "name": "Yellow Onions", "quantity": 1, "notes": "1 medium"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "2 tbsp"},
+      {"productID": "PROD-031", "name": "Parmesan Cheese", "quantity": 1, "notes": "for topping"},
+      {"productID": "PROD-019", "name": "Fresh Basil", "quantity": 1, "notes": "for garnish"}
+    ],
+    "instructions": [
+      "Bring a large pot of salted water to boil for pasta.",
+      "Heat olive oil in a large skillet over medium heat.",
+      "Sauté diced onions until translucent, about 5 minutes.",
+      "Add minced garlic and cook for 1 minute.",
+      "Add ground beef, breaking it up, cook until browned.",
+      "Pour in marinara sauce and simmer for 20 minutes.",
+      "Cook pasta according to package directions.",
+      "Serve pasta topped with sauce, parmesan, and fresh basil."
+    ]
+  },
+  {
+    "recipeID": "REC-002",
+    "name": "Chicken Stir Fry",
+    "description": "Quick and healthy Asian-inspired stir fry with crisp vegetables.",
+    "servings": 4,
+    "prepTime": "20 minutes",
+    "cookTime": "15 minutes",
+    "difficulty": "Easy",
+    "cuisine": "Asian",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/chicken_stirfry.jpg",
+    "ingredients": [
+      {"productID": "PROD-004", "name": "Boneless Chicken Breast", "quantity": 2, "notes": "2 lbs, sliced"},
+      {"productID": "PROD-025", "name": "Broccoli Crowns", "quantity": 1, "notes": "1 lb"},
+      {"productID": "PROD-028", "name": "Red Bell Peppers", "quantity": 2, "notes": "2 peppers, sliced"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 1, "notes": "3 cloves"},
+      {"productID": "PROD-038", "name": "Ginger Root", "quantity": 1, "notes": "1 inch piece"},
+      {"productID": "PROD-037", "name": "Soy Sauce", "quantity": 1, "notes": "3 tbsp"},
+      {"productID": "PROD-012", "name": "Jasmine Rice", "quantity": 1, "notes": "2 cups"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "2 tbsp"}
+    ],
+    "instructions": [
+      "Cook rice according to package directions.",
+      "Slice chicken breast into thin strips.",
+      "Cut broccoli into florets, slice bell peppers.",
+      "Heat oil in a wok or large skillet over high heat.",
+      "Stir fry chicken until cooked through, about 5-7 minutes.",
+      "Add vegetables, garlic, and ginger. Cook 3-4 minutes.",
+      "Add soy sauce and toss to combine.",
+      "Serve over steamed rice."
+    ]
+  },
+  {
+    "recipeID": "REC-003",
+    "name": "Classic Caesar Salad",
+    "description": "Fresh and crispy salad with homemade Caesar dressing.",
+    "servings": 4,
+    "prepTime": "15 minutes",
+    "cookTime": "0 minutes",
+    "difficulty": "Easy",
+    "cuisine": "American",
+    "category": "Salad",
+    "image": "http://localhost:10999/images/caesar_salad.jpg",
+    "ingredients": [
+      {"productID": "PROD-003", "name": "Organic Baby Spinach", "quantity": 2, "notes": "10 oz mixed greens"},
+      {"productID": "PROD-031", "name": "Parmesan Cheese", "quantity": 1, "notes": "shaved"},
+      {"productID": "PROD-024", "name": "Lemons", "quantity": 1, "notes": "for juice"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 1, "notes": "2 cloves"},
+      {"productID": "PROD-050", "name": "Dijon Mustard", "quantity": 1, "notes": "1 tsp"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "1/4 cup"},
+      {"productID": "PROD-006", "name": "Whole Wheat Bread", "quantity": 1, "notes": "for croutons"}
+    ],
+    "instructions": [
+      "Make croutons: cube bread, toss with olive oil, bake at 375°F for 10 minutes.",
+      "Make dressing: whisk garlic, lemon juice, mustard, and olive oil.",
+      "Wash and dry lettuce, tear into bite-sized pieces.",
+      "Toss lettuce with dressing.",
+      "Top with croutons and shaved parmesan.",
+      "Season with black pepper and serve immediately."
+    ]
+  },
+  {
+    "recipeID": "REC-004",
+    "name": "Loaded Baked Potato",
+    "description": "Perfectly baked potato with all your favorite toppings.",
+    "servings": 4,
+    "prepTime": "10 minutes",
+    "cookTime": "60 minutes",
+    "difficulty": "Easy",
+    "cuisine": "American",
+    "category": "Side Dish",
+    "image": "http://localhost:10999/images/baked_potato.jpg",
+    "ingredients": [
+      {"productID": "PROD-030", "name": "Potatoes Russet", "quantity": 1, "notes": "4 large potatoes"},
+      {"productID": "PROD-020", "name": "Butter Unsalted", "quantity": 1, "notes": "4 tbsp"},
+      {"productID": "PROD-034", "name": "Sour Cream", "quantity": 1, "notes": "1/2 cup"},
+      {"productID": "PROD-011", "name": "Sharp Cheddar Cheese", "quantity": 1, "notes": "1 cup shredded"},
+      {"productID": "PROD-033", "name": "Bacon", "quantity": 1, "notes": "4 strips, cooked and crumbled"},
+      {"productID": "PROD-035", "name": "Green Onions", "quantity": 1, "notes": "for garnish"}
+    ],
+    "instructions": [
+      "Preheat oven to 400°F.",
+      "Scrub potatoes and prick with a fork.",
+      "Rub with olive oil and salt.",
+      "Bake directly on oven rack for 50-60 minutes.",
+      "Cook bacon until crispy, crumble.",
+      "Cut potatoes open, fluff with fork.",
+      "Top with butter, sour cream, cheese, bacon, and green onions."
+    ]
+  },
+  {
+    "recipeID": "REC-005",
+    "name": "Banana Smoothie Bowl",
+    "description": "Healthy and refreshing breakfast smoothie bowl.",
+    "servings": 2,
+    "prepTime": "10 minutes",
+    "cookTime": "0 minutes",
+    "difficulty": "Easy",
+    "cuisine": "American",
+    "category": "Breakfast",
+    "image": "http://localhost:10999/images/smoothie_bowl.jpg",
+    "ingredients": [
+      {"productID": "PROD-010", "name": "Organic Bananas", "quantity": 1, "notes": "2 frozen bananas"},
+      {"productID": "PROD-009", "name": "Greek Yogurt Plain", "quantity": 1, "notes": "1 cup"},
+      {"productID": "PROD-001", "name": "Organic Whole Milk", "quantity": 1, "notes": "1/2 cup"},
+      {"productID": "PROD-023", "name": "Honey", "quantity": 1, "notes": "2 tbsp"}
+    ],
+    "instructions": [
+      "Freeze bananas overnight (slice before freezing).",
+      "Add frozen bananas, yogurt, and milk to blender.",
+      "Blend until smooth and thick.",
+      "Pour into bowls.",
+      "Drizzle with honey.",
+      "Add your favorite toppings: granola, fresh fruit, nuts."
+    ]
+  },
+  {
+    "recipeID": "REC-006",
+    "name": "Garlic Butter Salmon",
+    "description": "Pan-seared salmon with garlic butter sauce.",
+    "servings": 4,
+    "prepTime": "10 minutes",
+    "cookTime": "15 minutes",
+    "difficulty": "Medium",
+    "cuisine": "American",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/garlic_salmon.jpg",
+    "ingredients": [
+      {"productID": "PROD-007", "name": "Fresh Atlantic Salmon", "quantity": 2, "notes": "2 lbs, 4 fillets"},
+      {"productID": "PROD-020", "name": "Butter Unsalted", "quantity": 1, "notes": "4 tbsp"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 1, "notes": "4 cloves minced"},
+      {"productID": "PROD-024", "name": "Lemons", "quantity": 1, "notes": "for juice and slices"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "2 tbsp"},
+      {"productID": "PROD-025", "name": "Broccoli Crowns", "quantity": 1, "notes": "for serving"}
+    ],
+    "instructions": [
+      "Pat salmon fillets dry, season with salt and pepper.",
+      "Heat olive oil in a large skillet over medium-high heat.",
+      "Place salmon skin-side up, cook 4 minutes until golden.",
+      "Flip salmon, cook another 3-4 minutes.",
+      "Add butter and garlic to pan, baste salmon.",
+      "Squeeze lemon juice over salmon.",
+      "Serve with steamed broccoli and lemon slices."
+    ]
+  },
+  {
+    "recipeID": "REC-007",
+    "name": "Creamy Mushroom Pasta",
+    "description": "Rich and creamy pasta with sautéed mushrooms.",
+    "servings": 4,
+    "prepTime": "10 minutes",
+    "cookTime": "25 minutes",
+    "difficulty": "Easy",
+    "cuisine": "Italian",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/mushroom_pasta.jpg",
+    "ingredients": [
+      {"productID": "PROD-017", "name": "Spaghetti Pasta", "quantity": 1, "notes": "1 lb"},
+      {"productID": "PROD-029", "name": "Mushrooms White", "quantity": 2, "notes": "16 oz sliced"},
+      {"productID": "PROD-036", "name": "Heavy Cream", "quantity": 1, "notes": "1 cup"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 1, "notes": "3 cloves"},
+      {"productID": "PROD-020", "name": "Butter Unsalted", "quantity": 1, "notes": "3 tbsp"},
+      {"productID": "PROD-031", "name": "Parmesan Cheese", "quantity": 1, "notes": "1/2 cup grated"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "1 tbsp"}
+    ],
+    "instructions": [
+      "Cook pasta according to package directions, reserve 1 cup pasta water.",
+      "Heat butter and oil in a large skillet.",
+      "Add mushrooms, cook until golden brown, 8-10 minutes.",
+      "Add garlic, cook 1 minute.",
+      "Pour in heavy cream, simmer 5 minutes.",
+      "Add cooked pasta and parmesan, toss to coat.",
+      "Add pasta water as needed for desired consistency.",
+      "Season with salt and pepper, serve immediately."
+    ]
+  },
+  {
+    "recipeID": "REC-008",
+    "name": "Chicken Tacos",
+    "description": "Flavorful Mexican-style chicken tacos with fresh toppings.",
+    "servings": 4,
+    "prepTime": "20 minutes",
+    "cookTime": "15 minutes",
+    "difficulty": "Easy",
+    "cuisine": "Mexican",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/chicken_tacos.jpg",
+    "ingredients": [
+      {"productID": "PROD-004", "name": "Boneless Chicken Breast", "quantity": 2, "notes": "2 lbs"},
+      {"productID": "PROD-042", "name": "Corn Tortillas", "quantity": 1, "notes": "8 tortillas"},
+      {"productID": "PROD-008", "name": "Organic Avocados", "quantity": 1, "notes": "2 avocados"},
+      {"productID": "PROD-039", "name": "Lime", "quantity": 2, "notes": "for juice"},
+      {"productID": "PROD-040", "name": "Cilantro", "quantity": 1, "notes": "for garnish"},
+      {"productID": "PROD-043", "name": "Salsa Verde", "quantity": 1, "notes": "for topping"},
+      {"productID": "PROD-034", "name": "Sour Cream", "quantity": 1, "notes": "for topping"},
+      {"productID": "PROD-048", "name": "Cumin Ground", "quantity": 1, "notes": "1 tsp"}
+    ],
+    "instructions": [
+      "Season chicken with cumin, salt, and pepper.",
+      "Grill or pan-fry chicken until cooked through.",
+      "Let rest 5 minutes, then slice or shred.",
+      "Make guacamole: mash avocados with lime juice, salt.",
+      "Warm tortillas in a dry skillet.",
+      "Fill tortillas with chicken, guacamole, salsa, sour cream.",
+      "Top with cilantro and serve with lime wedges."
+    ]
+  },
+  {
+    "recipeID": "REC-009",
+    "name": "Thai Coconut Curry Shrimp",
+    "description": "Creamy coconut curry with tender shrimp and vegetables.",
+    "servings": 4,
+    "prepTime": "15 minutes",
+    "cookTime": "20 minutes",
+    "difficulty": "Medium",
+    "cuisine": "Thai",
+    "category": "Main Course",
+    "image": "http://localhost:10999/images/coconut_curry.jpg",
+    "ingredients": [
+      {"productID": "PROD-044", "name": "Shrimp Raw", "quantity": 2, "notes": "2 lbs"},
+      {"productID": "PROD-045", "name": "Coconut Milk", "quantity": 2, "notes": "2 cans"},
+      {"productID": "PROD-046", "name": "Curry Powder", "quantity": 1, "notes": "2 tbsp"},
+      {"productID": "PROD-028", "name": "Red Bell Peppers", "quantity": 1, "notes": "sliced"},
+      {"productID": "PROD-014", "name": "Fresh Garlic", "quantity": 1, "notes": "3 cloves"},
+      {"productID": "PROD-038", "name": "Ginger Root", "quantity": 1, "notes": "1 inch piece"},
+      {"productID": "PROD-047", "name": "Basmati Rice", "quantity": 1, "notes": "2 cups"},
+      {"productID": "PROD-040", "name": "Cilantro", "quantity": 1, "notes": "for garnish"},
+      {"productID": "PROD-039", "name": "Lime", "quantity": 2, "notes": "for serving"}
+    ],
+    "instructions": [
+      "Cook rice according to package directions.",
+      "Heat oil in a large pan over medium heat.",
+      "Sauté garlic and ginger for 1 minute.",
+      "Add curry powder, cook 30 seconds until fragrant.",
+      "Pour in coconut milk, bring to simmer.",
+      "Add bell peppers, cook 5 minutes.",
+      "Add shrimp, cook until pink, 3-4 minutes.",
+      "Serve over rice, garnish with cilantro and lime."
+    ]
+  },
+  {
+    "recipeID": "REC-010",
+    "name": "Avocado Toast with Eggs",
+    "description": "Trendy and nutritious breakfast or brunch option.",
+    "servings": 2,
+    "prepTime": "10 minutes",
+    "cookTime": "5 minutes",
+    "difficulty": "Easy",
+    "cuisine": "American",
+    "category": "Breakfast",
+    "image": "http://localhost:10999/images/avocado_toast.jpg",
+    "ingredients": [
+      {"productID": "PROD-006", "name": "Whole Wheat Bread", "quantity": 1, "notes": "4 slices"},
+      {"productID": "PROD-008", "name": "Organic Avocados", "quantity": 1, "notes": "2 ripe avocados"},
+      {"productID": "PROD-002", "name": "Large Brown Eggs", "quantity": 1, "notes": "4 eggs"},
+      {"productID": "PROD-024", "name": "Lemons", "quantity": 1, "notes": "for juice"},
+      {"productID": "PROD-005", "name": "Extra Virgin Olive Oil", "quantity": 1, "notes": "drizzle"}
+    ],
+    "instructions": [
+      "Toast bread slices until golden.",
+      "Mash avocados with lemon juice, salt, and pepper.",
+      "Cook eggs to your preference (poached, fried, or scrambled).",
+      "Spread mashed avocado on toast.",
+      "Top with eggs.",
+      "Drizzle with olive oil, add red pepper flakes if desired.",
+      "Season with salt and pepper, serve immediately."
+    ]
+  },
+  {
+    "recipeID": "REC-011",
+    "name": "Honey Glazed Carrots",
+    "description": "Sweet and savory glazed carrots, perfect side dish.",
+    "servings": 4,
+    "prepTime": "10 minutes",
+    "cookTime": "20 minutes",
+    "difficulty": "Easy",
+    "cuisine": "American",
+    "category": "Side Dish",
+    "image": "http://localhost:10999/images/glazed_carrots.jpg",
+    "ingredients": [
+      {"productID": "PROD-026", "name": "Carrots", "quantity": 1, "notes": "2 lbs, peeled and sliced"},
+      {"productID": "PROD-023", "name": "Honey", "quantity": 1, "notes": "3 tbsp"},
+      {"productID": "PROD-020", "name": "Butter Unsalted", "quantity": 1, "notes": "2 tbsp"}
+    ],
+    "instructions": [
+      "Peel and slice carrots into rounds or sticks.",
+      "Place carrots in a pot, cover with water, add salt.",
+      "Boil until tender, about 10-12 minutes.",
+      "Drain water, return carrots to pot.",
+      "Add butter and honey, cook over medium heat.",
+      "Toss until carrots are glazed and golden.",
+      "Season with salt and pepper, serve hot."
+    ]
+  },
+  {
+    "recipeID": "REC-012",
+    "name": "Greek Yogurt Parfait",
+    "description": "Layered yogurt with honey and fresh fruit.",
+    "servings": 2,
+    "prepTime": "10 minutes",
+    "cookTime": "0 minutes",
+    "difficulty": "Easy",
+    "cuisine": "Greek",
+    "category": "Breakfast",
+    "image": "http://localhost:10999/images/yogurt_parfait.jpg",
+    "ingredients": [
+      {"productID": "PROD-009", "name": "Greek Yogurt Plain", "quantity": 1, "notes": "2 cups"},
+      {"productID": "PROD-023", "name": "Honey", "quantity": 1, "notes": "2 tbsp"},
+      {"productID": "PROD-010", "name": "Organic Bananas", "quantity": 1, "notes": "1 sliced"},
+      {"productID": "PROD-002", "name": "Fresh Strawberries", "quantity": 1, "notes": "1 cup sliced"}
+    ],
+    "instructions": [
+      "Slice bananas and strawberries.",
+      "Layer yogurt in glasses or bowls.",
+      "Add a layer of fresh fruit.",
+      "Drizzle with honey.",
+      "Repeat layers.",
+      "Top with remaining fruit and honey drizzle.",
+      "Serve immediately or refrigerate for later."
+    ]
+  }
+]

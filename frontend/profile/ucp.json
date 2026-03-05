@@ -1,0 +1,41 @@
+{
+  "ucp": {
+    "spec": "https://ucp.dev/specification/reference",
+    "schema": "https://ucp.dev/schemas",
+    "version": "2026-01-11",
+    "capabilities": [
+      {
+        "name": "dev.ucp.shopping.checkout",
+        "version": "2026-01-11"
+      },
+      {
+        "name": "dev.ucp.shopping.fulfillment",
+        "version": "2026-01-11"
+      },
+      {
+        "name": "dev.ucp.shopping.discount",
+        "version": "2026-01-11"
+      },
+      {
+        "name": "dev.ucp.shopping.buyer_consent",
+        "version": "2026-01-11"
+      }
+    ]
+  },
+  "payment": {
+    "handlers": [
+      {
+        "id": "google_pay",
+        "type": "google_pay"
+      },
+      {
+        "id": "apple_pay",
+        "type": "apple_pay"
+      },
+      {
+        "id": "credit_card",
+        "type": "credit_card"
+      }
+    ]
+  }
+}

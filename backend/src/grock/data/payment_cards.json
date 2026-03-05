@@ -1,0 +1,32 @@
+[
+  {
+    "cardID": "CARD-001",
+    "label": "Personal Visa",
+    "brand": "visa",
+    "lastDigits": "4242",
+    "expiryMonth": 12,
+    "expiryYear": 2028,
+    "credentialToken": "tok_personal_visa_001",
+    "isDefault": true
+  },
+  {
+    "cardID": "CARD-002",
+    "label": "Grocery Visa",
+    "brand": "visa",
+    "lastDigits": "5555",
+    "expiryMonth": 6,
+    "expiryYear": 2027,
+    "credentialToken": "tok_grocery_visa_002",
+    "isDefault": false
+  },
+  {
+    "cardID": "CARD-003",
+    "label": "Rewards Visa",
+    "brand": "visa",
+    "lastDigits": "1234",
+    "expiryMonth": 3,
+    "expiryYear": 2029,
+    "credentialToken": "tok_rewards_visa_003",
+    "isDefault": false
+  }
+]

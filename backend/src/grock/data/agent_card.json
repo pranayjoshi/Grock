@@ -1,0 +1,84 @@
+{
+  "name": "Grock Grocery Agent",
+  "description": "Your AI-powered grocery shopping assistant. Find products, discover recipes, and add all ingredients to your cart with a single request.",
+  "url": "http://localhost:10999/",
+  "provider": {
+    "organization": "Grock Groceries",
+    "url": "https://grock.example.com"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://grock.example.com/docs",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "authentication": {
+    "schemes": []
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "product_search",
+      "name": "Product Search",
+      "description": "Search the grocery catalog for products by name, category, or ingredient. Find organic options, check availability, and compare prices.",
+      "tags": ["shopping", "search", "groceries"],
+      "examples": [
+        "Find organic vegetables",
+        "Show me dairy products",
+        "Search for fresh salmon",
+        "What bread do you have?"
+      ]
+    },
+    {
+      "id": "recipe_shopping",
+      "name": "Recipe Shopping",
+      "description": "Tell me a dish you want to make and I'll add all the required ingredients to your cart automatically. Supports various cuisines and meal types.",
+      "tags": ["recipes", "meal-planning", "cooking"],
+      "examples": [
+        "I want to make spaghetti bolognese",
+        "Add ingredients for chicken stir fry",
+        "What do I need for Thai coconut curry?",
+        "Help me make avocado toast"
+      ]
+    },
+    {
+      "id": "checkout",
+      "name": "Checkout Management",
+      "description": "Manage your shopping cart, update quantities, apply saved addresses, and complete your purchase with secure payment processing.",
+      "tags": ["checkout", "cart", "payment"],
+      "examples": [
+        "Show my cart",
+        "Remove eggs from cart",
+        "Use my home address for delivery",
+        "Complete my order"
+      ]
+    },
+    {
+      "id": "saved_addresses",
+      "name": "Saved Addresses",
+      "description": "Use your saved delivery addresses for faster checkout. Select from home, work, or other saved locations.",
+      "tags": ["addresses", "delivery", "convenience"],
+      "examples": [
+        "Show my saved addresses",
+        "Deliver to my work address",
+        "Use default address"
+      ]
+    }
+  ],
+  "supportsAuthenticatedExtendedCard": false,
+  "extensions": [
+    {
+      "uri": "https://ucp.dev/specification/reference?v=2026-01-11",
+      "required": true,
+      "config": {
+        "profileUrl": "http://localhost:10999/.well-known/ucp",
+        "capabilities": [
+          "dev.ucp.shopping.checkout",
+          "dev.ucp.shopping.fulfillment",
+          "dev.ucp.shopping.discount"
+        ]
+      }
+    }
+  ]
+}
