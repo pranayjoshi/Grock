@@ -31,7 +31,7 @@
 Watch the Grock demo — AI grocery chat, recipe shopping, cart, and checkout flow.
 
 <p align="center">
-  <video src="docs/Screen%20Recording%202026-03-05%20at%201.26.14%20PM.mov" controls width="720">Your browser does not support the video tag. <a href="docs/Screen%20Recording%202026-03-05%20at%201.26.14%20PM.mov">Download the demo (MOV)</a>.</video>
+  <video src="https://raw.githubusercontent.com/pranayjoshi/Grock/master/docs/Screen%20Recording%202026-03-05%20at%201.26.14%E2%80%AFPM.mov" controls width="720">Your browser does not support the video tag. <a href="https://github.com/pranayjoshi/Grock/blob/master/docs/Screen%20Recording%202026-03-05%20at%201.26.14%E2%80%AFPM.mov">Watch or download the demo (MOV)</a>.</video>
 </p>
 
 <p align="center">
