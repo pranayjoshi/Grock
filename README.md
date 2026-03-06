@@ -28,9 +28,11 @@
 
 ## Demo
 
-Watch the Grock demo video:
+Watch the Grock demo — AI grocery chat, recipe shopping, cart, and checkout flow.
 
-**[📹 Screen Recording 2026-03-05](docs/Screen%20Recording%202026-03-05%20at%201.26.14%20PM.mov)** — AI grocery chat, recipe shopping, cart, and checkout flow.
+<p align="center">
+  <video src="docs/Screen%20Recording%202026-03-05%20at%201.26.14%20PM.mov" controls width="720">Your browser does not support the video tag. <a href="docs/Screen%20Recording%202026-03-05%20at%201.26.14%20PM.mov">Download the demo (MOV)</a>.</video>
+</p>
 
 <p align="center">
   <img src="docs/message-flow.svg" alt="Message flow and agent tools" width="680" />
